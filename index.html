@@ -1,749 +1,220 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bom dia! | Uma mensagem de fé</title>
 
-<!-- Meta tags para prévia em card no WhatsApp e redes sociais (Open Graph) -->
-<meta name="description" content="Deus não se atrasa! Uma mensagem de fé, esperança e confiança no tempo perfeito do Senhor.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:site_name" content="O Tempo de Deus">
-<meta property="og:url" content="https://markondez.github.io/otempodedeus/">
-<meta property="og:title" content="Uma mensagem de fé para o seu coração">
-<meta property="og:description" content="Deus não se atrasa! O fato de ainda não ter acontecido não significa que Ele se esqueceu de você.">
-<meta property="og:image" content="https://markondez.github.io/otempodedeus/tempo1.webp">
-<meta property="og:image:alt" content="Ilustração de um vaso simbolizando entrega e renovação nas mãos de Deus">
 
-<!-- Tags para prévia em cards (Twitter / X e compatibilidade geral) -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Uma mensagem de fé para o seu coração">
-<meta name="twitter:description" content="Deus não se atrasa! O fato de ainda não ter acontecido não significa que Ele se esqueceu de você.">
-<meta name="twitter:image" content="https://markondez.github.io/otempodedeus/tempo1.webp">
 
-<!-- Fontes clássicas e acolhedoras do Google Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-<style>
-*, *::before, *::after {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+<meta property="og:title" content="Título da sua página">
+<meta property="og:description" content="Breve descrição da sua página">
+<meta property="og:url" content="https://www.seusite.com/pagina">
+<meta property="og:image" content="https://www.seusite.com/imagem.png">
 
-:root {
-    --azul-forte: #143668;
-    --azul-escuro: #0b2144;
-    --azul-medio: #214e8f;
-    --dourado: #b88725;
-    --dourado-claro: #d6a843;
-    --dourado-suave: rgba(184, 135, 37, 0.15);
-    --cinza-texto: #495466;
-    --texto-principal: #1b2432;
-    --borda-sutil: rgba(20, 54, 104, 0.16);
-    --borda-dourada: rgba(184, 135, 37, 0.34);
-    --branco: #ffffff;
-}
 
-body {
-    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
-    background: linear-gradient(145deg, #f2f5f9 0%, #e5ebf3 55%, #f6f3ea 100%);
-    color: var(--texto-principal);
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 118px 20px 86px;
-    position: relative;
-    overflow-x: hidden;
-}
 
-.luz-manha {
-    position: fixed;
-    top: -170px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 720px;
-    height: 720px;
-    background: radial-gradient(circle, rgba(20, 54, 104, 0.11) 0%, rgba(184, 135, 37, 0.10) 45%, rgba(255, 255, 255, 0) 72%);
-    pointer-events: none;
-    z-index: 0;
-    animation: pulsarLuz 7s ease-in-out infinite alternate;
-}
 
-@keyframes pulsarLuz {
-    0% { transform: translateX(-50%) scale(0.95); opacity: 0.65; }
-    100% { transform: translateX(-50%) scale(1.1); opacity: 1; }
-}
 
-/* Cabeçalho Fixo */
-header {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    text-align: center;
-    padding: 14px 20px;
-    background: rgba(255, 255, 255, 0.90);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border-bottom: 1px solid var(--borda-dourada);
-    box-shadow: 0 6px 24px rgba(11, 33, 68, 0.08);
-    z-index: 90;
-    animation: surgirSuave 0.8s ease-out both;
-}
 
-header h1 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 34px;
-    font-weight: 700;
-    color: var(--azul-escuro);
-    letter-spacing: -0.4px;
-    line-height: 1.1;
-}
 
-header p {
-    font-size: 10.5px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 2.6px;
-    color: var(--dourado);
-    margin-top: 4px;
-}
 
-main {
-    width: 100%;
-    max-width: 660px;
-    position: relative;
-    z-index: 1;
-    animation: surgirSuave 1.05s ease-out 0.12s both;
-}
 
-.card {
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    border-radius: 22px;
-    padding: 48px 46px;
-    box-shadow: 0 18px 48px rgba(11, 33, 68, 0.10), 0 3px 12px rgba(184, 135, 37, 0.08);
-    border: 1px solid rgba(255, 255, 255, 0.95);
-    outline: 1px solid var(--borda-sutil);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
-}
 
-.card.bencao-ativa {
-    box-shadow: 0 22px 55px rgba(20, 54, 104, 0.18), 0 0 0 2px rgba(184, 135, 37, 0.35);
-}
-
-.ornamento {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 24px;
-    color: var(--dourado);
-    font-size: 17px;
-}
-
-.ornamento span {
-    height: 1px;
-    width: 56px;
-    border-radius: 2px;
-    background: linear-gradient(90deg, transparent, var(--dourado-claro), var(--azul-forte), transparent);
-}
-
-/* Imagem acima do corpo da mensagem */
-.imagem-vaso {
-    margin: 0 auto 28px;
-    max-width: 540px;
-    border-radius: 16px;
-    overflow: hidden;
-    border: 1px solid var(--borda-dourada);
-    box-shadow: 0 12px 28px rgba(11, 33, 68, 0.12);
-    background: linear-gradient(145deg, #f5f7fa 0%, #eef2f7 100%);
-}
-
-.imagem-vaso img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-}
-
-.mensagem {
-    font-size: 17px;
-    font-weight: 500;
-    line-height: 1.9;
-    color: var(--texto-principal);
-    text-align: left;
-}
-
-.mensagem p {
-    margin-bottom: 20px;
-}
-
-.mensagem p:last-child {
-    margin-bottom: 0;
-}
-
-.titulo-chamada {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 29px;
-    font-weight: 700;
-    color: var(--azul-escuro);
-    text-align: center;
-    line-height: 1.25;
-    margin-bottom: 22px !important;
-}
-
-.destaque {
-    color: var(--azul-forte);
-    font-weight: 800;
-    background: linear-gradient(120deg, rgba(214, 168, 67, 0.24) 0%, rgba(20, 54, 104, 0.07) 100%);
-    background-repeat: no-repeat;
-    background-size: 100% 44%;
-    background-position: 0 88%;
-    padding: 0 4px;
-    border-radius: 3px;
-}
-
-.oracao-coracao {
-    margin-top: 26px;
-    padding: 22px 24px;
-    background: linear-gradient(135deg, #fbf8f0 0%, #f4f7fb 100%);
-    border-left: 4px solid var(--dourado);
-    border-radius: 12px;
-    border-top: 1px solid var(--borda-dourada);
-    border-right: 1px solid var(--borda-dourada);
-    border-bottom: 1px solid var(--borda-dourada);
-}
-
-.oracao-label {
-    font-size: 12px;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 1.8px;
-    color: var(--dourado);
-    margin-bottom: 8px;
-}
-
-.oracao-texto {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-style: italic;
-    font-size: 22px;
-    font-weight: 600;
-    line-height: 1.5;
-    color: var(--azul-escuro);
-    margin-bottom: 0 !important;
-}
-
-.versiculo {
-    margin-top: 32px;
-    padding: 26px 28px;
-    background: linear-gradient(135deg, #f5f7fa 0%, #eef2f7 100%);
-    border-radius: 16px;
-    border: 1px solid var(--borda-dourada);
-    text-align: center;
-    position: relative;
-}
-
-.versiculo blockquote {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-style: italic;
-    font-size: 25px;
-    font-weight: 600;
-    line-height: 1.45;
-    color: var(--azul-escuro);
-    margin-bottom: 10px;
-}
-
-.versiculo cite {
-    display: block;
-    font-style: normal;
-    font-size: 11.5px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--dourado);
-}
-
-.rodape-card {
-    margin-top: 32px;
-    padding-top: 24px;
-    border-top: 1px solid var(--borda-dourada);
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 18px;
-}
-
-.assinatura {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 27px;
-    font-weight: 700;
-    color: var(--azul-forte);
-    letter-spacing: 0.2px;
-}
-
-.acoes {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-}
-
-.btn {
-    font-family: 'Manrope', sans-serif;
-    font-size: 13px;
-    font-weight: 800;
-    padding: 11px 22px;
-    border-radius: 7px;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    transition: all 0.25s ease;
-    border: 1px solid rgba(184, 135, 37, 0.55);
-    background: #ffffff;
-    color: var(--azul-forte);
-}
-
-.btn:hover {
-    background: #fbf7ed;
-    border-color: var(--dourado);
-    transform: translateY(-2px);
-    box-shadow: 0 7px 18px rgba(20, 54, 104, 0.11);
-}
-
-.btn-primario {
-    background: linear-gradient(135deg, var(--azul-forte) 0%, var(--azul-escuro) 100%);
-    color: #ffffff;
-    border: 1px solid var(--dourado-claro);
-    box-shadow: 0 7px 18px rgba(11, 33, 68, 0.22);
-}
-
-.btn-primario:hover {
-    background: linear-gradient(135deg, var(--azul-medio) 0%, var(--azul-forte) 100%);
-    color: #fff3d1;
-    box-shadow: 0 9px 22px rgba(11, 33, 68, 0.28);
-}
-
-/* Footer Fixo */
-footer {
-    position: fixed;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    padding: 13px 20px;
-    text-align: center;
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(14px);
-    -webkit-backdrop-filter: blur(14px);
-    border-top: 1px solid var(--borda-dourada);
-    box-shadow: 0 -6px 24px rgba(11, 33, 68, 0.07);
-    z-index: 90;
-    animation: surgirSuave 1s ease-out 0.2s both;
-}
-
-footer p {
-    font-size: 12.5px;
-    color: var(--azul-escuro);
-    font-weight: 700;
-}
-
-.modal-overlay {
-    position: fixed;
-    inset: 0;
-    background: rgba(11, 25, 48, 0.52);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.35s ease, visibility 0.35s ease;
-    z-index: 200;
-}
-
-.modal-overlay.visivel {
-    opacity: 1;
-    visibility: visible;
-}
-
-.modal-box {
-    background: linear-gradient(155deg, #ffffff 0%, #f3f6fa 100%);
-    border-radius: 22px;
-    padding: 44px 36px 36px;
-    max-width: 440px;
-    width: 100%;
-    text-align: center;
-    border: 1px solid var(--borda-dourada);
-    box-shadow: 0 25px 65px rgba(11, 25, 48, 0.28), 0 0 0 1px rgba(20, 54, 104, 0.14);
-    transform: scale(0.9) translateY(14px);
-    transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
-    position: relative;
-}
-
-.modal-overlay.visivel .modal-box {
-    transform: scale(1) translateY(0);
-}
-
-.modal-icone {
-    width: 72px;
-    height: 72px;
-    margin: 0 auto 18px;
-    border-radius: 50%;
-    background: linear-gradient(145deg, var(--azul-forte), var(--azul-escuro));
-    border: 2px solid var(--dourado-claro);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 31px;
-    box-shadow: 0 9px 22px rgba(11, 33, 68, 0.24);
-}
-
-.modal-box h2 {
-    font-family: 'Cormorant Garamond', Georgia, serif;
-    font-size: 34px;
-    font-weight: 700;
-    color: var(--azul-escuro);
-    margin-bottom: 12px;
-    line-height: 1.15;
-}
-
-.modal-box p {
-    font-size: 15.5px;
-    font-weight: 500;
-    line-height: 1.75;
-    color: var(--texto-principal);
-    margin-bottom: 26px;
-}
-
-.modal-box .btn-fechar {
-    padding: 12px 32px;
-    font-size: 14px;
-    font-weight: 800;
-}
-
-.toast {
-    position: fixed;
-    bottom: 64px;
-    left: 50%;
-    transform: translateX(-50%) translateY(20px);
-    background: var(--azul-escuro);
-    color: #fff6df;
-    border: 1px solid var(--dourado-claro);
-    padding: 11px 22px;
-    border-radius: 7px;
-    font-size: 13px;
-    font-weight: 700;
-    box-shadow: 0 9px 22px rgba(11, 33, 68, 0.26);
-    opacity: 0;
-    pointer-events: none;
-    transition: all 0.35s ease;
-    z-index: 150;
-}
-
-.toast.visivel {
-    opacity: 1;
-    transform: translateX(-50%) translateY(0);
-}
-
-@keyframes surgirSuave {
-    from {
-        opacity: 0;
-        transform: translateY(14px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-@media (max-width: 600px) {
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Bom dia, meu amor ❤️</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; }
     body {
-        padding: 102px 14px 78px;
+      min-height: 100vh;
+      overflow: hidden;
+      display: grid;
+      place-items: center;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(255,255,255,.95), transparent 24%),
+        radial-gradient(circle at 85% 80%, rgba(255,255,255,.8), transparent 28%),
+        linear-gradient(135deg, #ffe3ec, #fff8e7 48%, #ffd6e2);
+      color: #8d1238;
     }
-
-    header {
-        padding: 12px 14px;
-    }
-
-    header h1 {
-        font-size: 29px;
-    }
-
-    header p {
-        font-size: 9.5px;
-        letter-spacing: 2px;
-    }
-
     .card {
-        padding: 32px 24px;
-        border-radius: 19px;
+      position: relative;
+      z-index: 2;
+      width: min(90vw, 650px);
+      padding: clamp(28px, 6vw, 56px) 22px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.85);
+      border-radius: 30px;
+      background: rgba(255,255,255,.72);
+      box-shadow: 0 20px 60px rgba(160, 40, 80, .16);
+      backdrop-filter: blur(7px);
+      animation: appear 1s ease both;
     }
-
-    .imagem-vaso {
-        max-width: 100%;
-        margin-bottom: 22px;
+    .little-heart { font-size: clamp(2rem, 6vw, 3.5rem); animation: heartbeat 1.5s infinite; }
+    h1 {
+      margin: 12px 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.1rem, 7vw, 4.5rem);
+      line-height: 1.1;
+      color: #b51f4c;
+      text-shadow: 0 2px 0 #fff;
     }
-
-    .titulo-chamada {
-        font-size: 25px;
+    .love {
+      margin: 10px 0 20px;
+      font-size: clamp(2rem, 7vw, 4rem);
+      font-weight: 800;
+      color: #e52b58;
+      text-shadow: 2px 3px 0 rgba(255, 190, 205, .7);
     }
-
-    .mensagem {
-        font-size: 15.5px;
-        line-height: 1.85;
+    .subtitle { font-size: clamp(1rem, 3vw, 1.2rem); color: #87445a; }
+    .hint { margin-top: 24px; font-size: .85rem; color: #a36a7c; }
+    .balloon {
+      position: fixed;
+      z-index: 1;
+      bottom: -140px;
+      width: var(--w, 54px);
+      height: calc(var(--w, 54px) * 1.23);
+      border-radius: 50% 50% 46% 46%;
+      background: var(--color, #f44366);
+      box-shadow: inset -9px -8px 0 rgba(0,0,0,.08), inset 8px 7px 0 rgba(255,255,255,.25), 0 8px 14px rgba(100,20,50,.12);
+      animation: rise var(--duration, 7s) linear forwards;
+      pointer-events: none;
     }
-
-    .oracao-texto {
-        font-size: 19px;
+    .balloon::before {
+      content: "";
+      position: absolute;
+      left: 50%; bottom: -7px;
+      transform: translateX(-50%);
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-bottom: 0;
+      border-top: 10px solid var(--color, #f44366);
     }
-
-    .versiculo {
-        padding: 20px 18px;
+    .balloon::after {
+      content: "";
+      position: absolute;
+      top: calc(100% + 4px); left: 50%;
+      width: 1px; height: 55px;
+      background: rgba(110,70,80,.45);
+      transform: rotate(4deg);
+      transform-origin: top;
     }
-
-    .versiculo blockquote {
-        font-size: 21px;
+    .confetti {
+      position: fixed;
+      z-index: 3;
+      top: -15px;
+      width: 9px; height: 14px;
+      background: var(--color);
+      animation: confettiFall var(--duration) ease-in forwards;
+      pointer-events: none;
     }
-
-    .assinatura {
-        font-size: 24px;
+    .sparkle {
+      position: fixed; z-index: 1; pointer-events: none;
+      animation: sparkle 1.5s ease-out forwards;
+      font-size: 22px;
     }
-
-    footer {
-        padding: 11px 14px;
+    @keyframes rise {
+      0% { transform: translate3d(0, 0, 0) rotate(-8deg); }
+      25% { transform: translate3d(25px, -28vh, 0) rotate(8deg); }
+      55% { transform: translate3d(-22px, -60vh, 0) rotate(-7deg); }
+      100% { transform: translate3d(18px, -125vh, 0) rotate(9deg); }
     }
-
-    footer p {
-        font-size: 11.5px;
+    @keyframes confettiFall {
+      0% { transform: translateY(-5vh) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(115vh) rotate(720deg); opacity: 0; }
     }
-
-    .toast {
-        bottom: 58px;
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(18px) scale(.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
     }
-
-    .modal-box {
-        padding: 36px 24px 30px;
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(1.16); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.1); }
     }
-
-    .modal-box h2 {
-        font-size: 30px;
+    @keyframes sparkle {
+      0% { opacity: 0; transform: scale(.4) rotate(0); }
+      30% { opacity: 1; }
+      100% { opacity: 0; transform: scale(1.4) rotate(35deg) translateY(-35px); }
     }
-
-    .modal-box p {
-        font-size: 14.5px;
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
     }
-}
-</style>
+  </style>
 </head>
-
 <body>
+  <main class="card" aria-live="polite">
+    <div class="little-heart">❤️</div>
+    <h1>Bom dia, meu Amor.</h1>
+    <div class="love">Te amo! 💋</div>
+    <div class="subtitle">Que seu dia seja lindo, leve e cheio de bênçãos. 🌷</div>
+    <div class="hint">Excelente terça-feira ❤️</div>
+  </main>
 
-<div class="luz-manha" aria-hidden="true"></div>
+  <script>
+    const colors = ["#f72555", "#ffbe0b", "#fb5607", "#ff70a6", "#9b5de5", "#00bbf9", "#06d6a0", "#e63946"];
+    const random = (min, max) => Math.random() * (max - min) + min;
 
-<header>
-    <h1 id="saudacaoTitulo">Bom dia!</h1>
-    <p>Uma mensagem para o seu coração</p>
-</header>
-
-<main>
-    <article class="card" id="cartao">
-        <div class="ornamento" aria-hidden="true">
-            <span></span>
-            ✦
-            <span></span>
-        </div>
-
-        <figure class="imagem-vaso">
-            <img src="tempo1.webp" alt="Ilustração de um vaso simbolizando entrega e renovação nas mãos de Deus">
-        </figure>
-
-        <div class="mensagem">
-            <p class="titulo-chamada">Deus não se atrasa!</p>
-
-            <p>
-                Existem momentos em que a ansiedade nos faz acreditar que as coisas estão demorando demais. Olhamos ao redor, vemos pessoas realizando sonhos e alcançando conquistas, e começamos a perguntar: “Será que chegou a minha vez? Será que Deus se esqueceu de mim?”
-            </p>
-
-            <p>
-                Mas precisamos compreender uma verdade: <span class="destaque">Deus não trabalha segundo a nossa pressa, mas segundo a perfeição dos Seus propósitos.</span>
-            </p>
-
-            <p>
-                Às vezes, aquilo que chamamos de demora é apenas Deus conduzindo as coisas para que aconteçam no momento certo. 
-            </p>
-
-            <p>
-                Não podemos confundir o silêncio de Deus com ausência, muito menos a espera com abandono. <span class="destaque">O fato de ainda não ter acontecido não significa que Deus tenha se esquecido de você.</span>
-            </p>
-
-            <p>
-                Talvez você esteja esperando uma resposta, uma oportunidade, uma mudança ou a realização de um sonho. Enquanto espera, não permita que a ansiedade ocupe o lugar da confiança. Continue orando, fazendo a sua parte e mantendo o coração firme no Senhor.
-            </p>
-
-            <p>
-                Deus conhece o caminho, enxerga aquilo que ainda não conseguimos enxergar e sabe quando cada coisa deve acontecer. O que hoje parece demora pode fazer parte de um cuidado que só compreenderemos mais adiante.
-            </p>
-
-            <p>
-                <span class="destaque">Não tente antecipar aquilo que Deus está conduzindo com sabedoria.</span> Nem tudo precisa acontecer no nosso tempo. 
-            </p>
-
-            <p>
-                Não se desespere com o tempo e não perca a esperança durante a espera. Se ainda não aconteceu, confie: o Senhor continua no controle e sabe o que é melhor para você.
-            </p>
-
-            <div class="oracao-coracao">
-                <div class="oracao-label">Para guardar no coração:</div>
-                <p class="oracao-texto">
-                    "Senhor, acalma meu coração quando a espera parecer longa. Ensina-me a confiar nos Teus planos, a respeitar o Teu tempo e a não permitir que a ansiedade seja maior do que a minha fé. Que eu saiba esperar, agir e descansar na certeza de que Tu sabes o que é melhor para mim. Amém!"
-                </p>
-            </div>
-        </div>
-
-        <div class="versiculo">
-            <blockquote>
-                "Tudo tem o seu tempo determinado, e há tempo para todo o propósito debaixo do céu."
-            </blockquote>
-            <cite>Referência: Eclesiastes 3:1</cite>
-        </div>
-
-        <div class="rodape-card">
-            <div class="assinatura">Marconde Silva! 🌷</div>
-
-            <div class="acoes">
-                <button type="button" class="btn btn-primario" onclick="receberBencao()">
-                    ✨ Receber esta palavra
-                </button>
-                <button type="button" class="btn" onclick="compartilharMensagem()">
-                    💌 Compartilhar
-                </button>
-            </div>
-        </div>
-    </article>
-</main>
-
-<footer>
-    <p id="rodapeTexto">❤️ Que Deus ilumine seus caminhos e abençoe seu dia! 🙏</p>
-</footer>
-
-<!-- Modal Centralizado -->
-<div class="modal-overlay" id="modalBencao" role="dialog" aria-modal="true" aria-labelledby="modalTitulo" onclick="fecharModalFora(event)">
-    <div class="modal-box">
-        <div class="modal-icone" id="modalIcone" aria-hidden="true">☀️</div>
-        <h2 id="modalTitulo">Amém! Palavra recebida</h2>
-        <p id="modalTexto">
-            Que Deus acalme seu coração, fortaleça sua fé e ensine você a descansar no tempo perfeito dEle.
-        </p>
-        <button type="button" class="btn btn-primario btn-fechar" onclick="fecharModal()">
-            Gratidão 🙏
-        </button>
-    </div>
-</div>
-
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-<script>
-let saudacaoAtual = 'Bom dia!';
-let emojiAtual = '☀️';
-
-function atualizarSaudacaoPorHorario() {
-    const hora = new Date().getHours();
-    const tituloEl = document.getElementById('saudacaoTitulo');
-    const modalIconeEl = document.getElementById('modalIcone');
-    const modalTextoEl = document.getElementById('modalTexto');
-    const rodapeTextoEl = document.getElementById('rodapeTexto');
-
-    if (hora >= 5 && hora < 12) {
-        saudacaoAtual = 'Bom dia!';
-        emojiAtual = '☀️';
-        rodapeTextoEl.textContent = '❤️ Que Deus ilumine seus caminhos e abençoe seu dia! 🙏';
-        modalTextoEl.textContent = 'Que Deus acalme seu coração, fortaleça sua fé e ensine você a descansar no tempo perfeito dEle.';
-    } else if (hora >= 12 && hora < 18) {
-        saudacaoAtual = 'Boa tarde!';
-        emojiAtual = '🌤️';
-        rodapeTextoEl.textContent = '❤️ Que Deus ilumine seus caminhos e abençoe sua tarde! 🙏';
-        modalTextoEl.textContent = 'Que Deus renove suas forças nesta tarde e fortaleça sua confiança nos propósitos dEle.';
-    } else {
-        saudacaoAtual = 'Boa noite!';
-        emojiAtual = '🌙';
-        rodapeTextoEl.textContent = '❤️ Que Deus ilumine seus caminhos e abençoe sua noite! 🙏';
-        modalTextoEl.textContent = 'Que Deus conceda descanso ao seu coração e renove sua esperança para confiar no amanhã.';
+    function createBalloon(x, delay = 0) {
+      const balloon = document.createElement("div");
+      balloon.className = "balloon";
+      balloon.style.left = x + "vw";
+      balloon.style.setProperty("--w", random(34, 70) + "px");
+      balloon.style.setProperty("--color", colors[Math.floor(Math.random() * colors.length)]);
+      balloon.style.setProperty("--duration", random(5.5, 9) + "s");
+      balloon.style.animationDelay = delay + "s";
+      document.body.appendChild(balloon);
+      balloon.addEventListener("animationend", () => balloon.remove());
     }
 
-    tituloEl.textContent = saudacaoAtual;
-    modalIconeEl.textContent = emojiAtual;
-    document.title = `${saudacaoAtual} | Uma mensagem de fé`;
-}
-
-atualizarSaudacaoPorHorario();
-
-function receberBencao() {
-    const cartao = document.getElementById('cartao');
-    const modal = document.getElementById('modalBencao');
-    cartao.classList.add('bencao-ativa');
-    modal.classList.add('visivel');
-}
-
-function fecharModal() {
-    const modal = document.getElementById('modalBencao');
-    modal.classList.remove('visivel');
-}
-
-function fecharModalFora(event) {
-    if (event.target.id === 'modalBencao') {
-        fecharModal();
-    }
-}
-
-document.addEventListener('keydown', function(event) {
-    if (event.key === 'Escape') {
-        fecharModal();
-    }
-});
-
-function mostrarAviso(texto) {
-    const toast = document.getElementById('toast');
-    toast.textContent = texto;
-    toast.classList.add('visivel');
-    clearTimeout(window.toastTimer);
-    window.toastTimer = setTimeout(() => {
-        toast.classList.remove('visivel');
-    }, 3200);
-}
-
-async function compartilharMensagem() {
-    const texto = `${emojiAtual} ${saudacaoAtual} Deus não se atrasa! O tempo dEle é perfeito!\n\nO fato de ainda não ter acontecido não significa que Deus tenha se esquecido de você. Continue orando, fazendo a sua parte e confiando: o Senhor conhece o momento certo e sabe o que é melhor.\n\n"Tudo tem o seu tempo determinado, e há tempo para todo o propósito debaixo do céu." — Eclesiastes 3:1 🙏`;
-
-    if (navigator.share) {
-        try {
-            await navigator.share({
-                title: `${saudacaoAtual} | Uma mensagem de fé`,
-                text: texto
-            });
-            return;
-        } catch (err) {
-            if (err.name === 'AbortError') return;
-        }
+    function createConfetti() {
+      for (let i = 0; i < 100; i++) {
+        const piece = document.createElement("div");
+        piece.className = "confetti";
+        piece.style.left = random(0, 100) + "vw";
+        piece.style.setProperty("--color", colors[Math.floor(Math.random() * colors.length)]);
+        piece.style.setProperty("--duration", random(2.5, 5) + "s");
+        piece.style.animationDelay = random(0, 1.2) + "s";
+        piece.style.transform = `rotate(${random(0, 360)}deg)`;
+        document.body.appendChild(piece);
+        piece.addEventListener("animationend", () => piece.remove());
+      }
     }
 
-    try {
-        await navigator.clipboard.writeText(texto);
-        mostrarAviso('Mensagem copiada para enviar a alguém especial! 💛');
-    } catch (e) {
-        mostrarAviso('Selecione e copie o texto acima para compartilhar.');
+    function createSparkles() {
+      const symbols = ["💖", "✨", "💕", "❤️", "🌟"];
+      for (let i = 0; i < 22; i++) {
+        const spark = document.createElement("div");
+        spark.className = "sparkle";
+        spark.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+        spark.style.left = random(3, 94) + "vw";
+        spark.style.top = random(5, 90) + "vh";
+        spark.style.animationDelay = random(0, 1.2) + "s";
+        document.body.appendChild(spark);
+        spark.addEventListener("animationend", () => spark.remove());
+      }
     }
-}
-</script>
 
+    // Grande explosão inicial ao abrir ou atualizar a página.
+    function celebration() {
+      for (let i = 0; i < 54; i++) {
+        createBalloon(random(0, 100), random(0, 1.8));
+      }
+      createConfetti();
+      createSparkles();
+
+      // Alguns balões continuam subindo para manter a animação viva.
+      let count = 0;
+      const interval = setInterval(() => {
+        createBalloon(random(0, 100), 0);
+        count++;
+        if (count >= 18) clearInterval(interval);
+      }, 450);
+    }
+
+    window.addEventListener("load", celebration);
+  </script>
 </body>
 </html>
